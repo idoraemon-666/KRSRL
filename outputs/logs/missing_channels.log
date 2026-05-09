@@ -1,0 +1,49 @@
+nohup: ignoring input
+[INFO] Loading processed data: /home/uu202313427/KRSRL_Repro/data/processed/indy_20170124_01_mua_100ms.npz
+[INFO] X_train: (3540, 96), y_train: (3540, 2)
+[INFO] X_test:  (1180, 96), y_test:  (1180, 2)
+[INFO] Device: cuda
+[INFO] Loaded checkpoint: /home/uu202313427/KRSRL_Repro/outputs/checkpoints/krsrl_best.pt
+[INFO] Best epoch: 5
+[INFO] Best val R2 in checkpoint: 0.7159
+[INFO] Prototypes: 300
+Missing-channel eval:   0%|          | 0/26 [00:00<?, ?it/s][RESULT] missing=00 | run=0 | test_r2=0.6799 | test_rmse=31.8093 | test_cc=0.8253
+Missing-channel eval:   4%|▍         | 1/26 [00:00<00:06,  3.67it/s][RESULT] missing=05 | run=0 | test_r2=0.6823 | test_rmse=31.6891 | test_cc=0.8260
+[RESULT] missing=05 | run=1 | test_r2=0.6650 | test_rmse=32.5503 | test_cc=0.8172
+[RESULT] missing=05 | run=2 | test_r2=0.6800 | test_rmse=31.8005 | test_cc=0.8263
+[RESULT] missing=05 | run=3 | test_r2=0.6758 | test_rmse=32.0027 | test_cc=0.8237
+[RESULT] missing=05 | run=4 | test_r2=0.6544 | test_rmse=33.0673 | test_cc=0.8132
+[RESULT] missing=10 | run=0 | test_r2=0.6785 | test_rmse=31.8456 | test_cc=0.8292
+[RESULT] missing=10 | run=1 | test_r2=0.6474 | test_rmse=33.3944 | test_cc=0.8073
+[RESULT] missing=10 | run=2 | test_r2=0.6691 | test_rmse=32.3270 | test_cc=0.8239
+[RESULT] missing=10 | run=3 | test_r2=0.6591 | test_rmse=32.8011 | test_cc=0.8141
+[RESULT] missing=10 | run=4 | test_r2=0.6690 | test_rmse=32.3391 | test_cc=0.8246
+[RESULT] missing=15 | run=0 | test_r2=0.6708 | test_rmse=32.2455 | test_cc=0.8214
+[RESULT] missing=15 | run=1 | test_r2=0.6089 | test_rmse=35.2034 | test_cc=0.7853
+[RESULT] missing=15 | run=2 | test_r2=0.6485 | test_rmse=33.3527 | test_cc=0.8138
+[RESULT] missing=15 | run=3 | test_r2=0.5834 | test_rmse=36.3605 | test_cc=0.7635
+[RESULT] missing=15 | run=4 | test_r2=0.6753 | test_rmse=32.0112 | test_cc=0.8275
+[RESULT] missing=20 | run=0 | test_r2=0.6427 | test_rmse=33.5510 | test_cc=0.8058
+[RESULT] missing=20 | run=1 | test_r2=0.5652 | test_rmse=37.1390 | test_cc=0.7691
+[RESULT] missing=20 | run=2 | test_r2=0.5420 | test_rmse=37.9566 | test_cc=0.7677
+[RESULT] missing=20 | run=3 | test_r2=0.5474 | test_rmse=37.8145 | test_cc=0.7536
+[RESULT] missing=20 | run=4 | test_r2=0.6589 | test_rmse=32.7545 | test_cc=0.8224
+[RESULT] missing=25 | run=0 | test_r2=0.6353 | test_rmse=33.9198 | test_cc=0.8023
+[RESULT] missing=25 | run=1 | test_r2=0.6299 | test_rmse=34.1759 | test_cc=0.8090
+[RESULT] missing=25 | run=2 | test_r2=0.5667 | test_rmse=36.9129 | test_cc=0.7797
+[RESULT] missing=25 | run=3 | test_r2=0.6461 | test_rmse=33.3325 | test_cc=0.8137
+[RESULT] missing=25 | run=4 | test_r2=0.5583 | test_rmse=37.3349 | test_cc=0.7560
+Missing-channel eval: 100%|██████████| 26/26 [00:00<00:00, 79.36it/s]
+[OK] Missing-channel experiment complete
+[OK] Raw CSV:     /home/uu202313427/KRSRL_Repro/outputs/results/missing_channel_results_raw.csv
+[OK] Summary CSV: /home/uu202313427/KRSRL_Repro/outputs/results/missing_channel_results_summary.csv
+[OK] JSON:        /home/uu202313427/KRSRL_Repro/outputs/results/missing_channel_results.json
+[OK] FIG:         /home/uu202313427/KRSRL_Repro/outputs/figures/missing_channel_r2_cc.png
+
+========== Summary ==========
+missing=00 | R2=0.6799±0.0000 | RMSE=31.8093±0.0000 | CC=0.8253±0.0000
+missing=05 | R2=0.6715±0.0104 | RMSE=32.2220±0.5161 | CC=0.8213±0.0052
+missing=10 | R2=0.6646±0.0106 | RMSE=32.5414±0.5227 | CC=0.8198±0.0080
+missing=15 | R2=0.6374±0.0358 | RMSE=33.8347±1.6933 | CC=0.8023±0.0242
+missing=20 | R2=0.5912±0.0495 | RMSE=35.8431±2.2283 | CC=0.7837±0.0259
+missing=25 | R2=0.6073±0.0370 | RMSE=35.1352±1.6520 | CC=0.7921±0.0215
